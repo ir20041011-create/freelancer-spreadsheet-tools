@@ -10,7 +10,7 @@ Small, free tools for freelancers and small businesses who run their admin in Go
 - Automatic email reminder for overdue invoices in Google Sheets (no Zapier)
 - How to calculate my real hourly rate as a freelancer
 
-Questions? Ask in [Discussions](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/discussions) — answers stay public for the next person.
+Questions? Ask in [Discussions](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/discussions) (FAQ: [#N/A](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/discussions/2) · [SUM too low](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/discussions/3) · [merging CSV](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/discussions/4)). Found a bug? [Open an issue](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/issues/new/choose).
 
 | Problem | Tool |
 |---|---|
@@ -33,6 +33,10 @@ python csv/clean_csv.py exports/ cleaned.xlsx --key order_id --amount amount --d
 
 Step-by-step guide: [How to merge several CSV exports and remove duplicates](https://iridescent0.gumroad.com/p/how-to-merge-several-csv-exports-and-remove-duplicates-free-python-script?utm_source=github&utm_medium=readme&utm_campaign=csv)
 
+![Example: 3 messy CSV exports reconciled into clean rows, removed duplicates and rows to review](docs/csv-cleanup-example.png)
+
+*Numbers from our own test files, not client data.*
+
 ## 2. Daily email of overdue invoices (Google Apps Script)
 
 Paste [`overdue_summary.gs`](apps-script/overdue_summary.gs) into Extensions > Apps Script, run it once to allow access, then add a daily time-driven trigger. It reads an `Invoices` sheet whose Status column says `Overdue` and emails you invoice number, client, balance and days overdue. No paid automation tool needed.
@@ -42,6 +46,8 @@ Comparison with Zapier Free and Make Free: [Overdue invoice reminders on free pl
 ## 3. Formulas
 
 See [`formulas/invoice-tracker-formulas.md`](formulas/invoice-tracker-formulas.md) for balance, status (Paid / Overdue / Part paid / Open), days overdue, client-name lookup that survives typos, real hourly rate per project, and the two most common reasons a total is wrong.
+
+![Example: a broken sheet (#N/A, total 2,040) and the fixed sheet (5,540 / 5,085) checked against an independent calculation](docs/sheets-fix-example.png)
 
 ## Templates (optional)
 
