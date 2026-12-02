@@ -1,6 +1,16 @@
-# Freelancer spreadsheet tools
+# Freelancer spreadsheet tools: merge CSV files, remove duplicates, track unpaid invoices, fix #N/A
 
 Small, free tools for freelancers and small businesses who run their admin in Google Sheets or Excel. Each one solves one recurring problem and can be copied as-is.
+
+**Common searches this answers**
+- How to combine multiple CSV files into one Excel file and remove duplicates
+- Google Sheets VLOOKUP returns #N/A even though the value is there
+- Google Sheets / Excel SUM not adding up (numbers stored as text)
+- Free invoice tracker spreadsheet: who still owes me money, days overdue
+- Automatic email reminder for overdue invoices in Google Sheets (no Zapier)
+- How to calculate my real hourly rate as a freelancer
+
+Questions? Ask in [Discussions](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/discussions) — answers stay public for the next person.
 
 | Problem | Tool |
 |---|---|
@@ -38,4 +48,14 @@ See [`formulas/invoice-tracker-formulas.md`](formulas/invoice-tracker-formulas.m
 - [Free Overdue Invoice Tracker](https://iridescent0.gumroad.com/l/knqzkc?utm_source=github&utm_medium=readme&utm_campaign=free_tracker) — the invoice columns above, ready for Google Sheets and Excel (free download)
 - [Freelancer Business Toolkit](https://iridescent0.gumroad.com/l/whrmsu?utm_source=github&utm_medium=readme&utm_campaign=toolkit) ($12) — clients, projects, invoices, income & expenses and a profit dashboard in one workbook
 
-Disclosure: the templates above are ours. Everything in this repository is free to use under the MIT license.
+## Rather have it done for you? (fixed price, no subscription)
+
+| If this is you | Service |
+|---|---|
+| Your own sheet shows #N/A, wrong totals or a broken report | [Google Sheets fix — $39](https://iridescent0.gumroad.com/l/znveazj?utm_source=github&utm_medium=readme&utm_campaign=svc_fix): up to 3 broken formulas or reports fixed in 3 business days, each fix checked against an independent calculation |
+| You get messy CSV/Excel exports every month | [CSV & Excel cleanup — $49](https://iridescent0.gumroad.com/l/vawtqo?utm_source=github&utm_medium=readme&utm_campaign=svc_csv): up to 5 files merged into one clean table, every removed or flagged row listed, plus a script adapted to your columns |
+| You are not sure what to automate first | [AI Workflow Audit — $149](https://iridescent0.gumroad.com/l/yybbkm?utm_source=github&utm_medium=readme&utm_campaign=svc_audit): a written report on which steps of your recurring admin are worth automating and how |
+
+We have no client reviews yet; the work is done with AI tools and checked before it is sent.
+
+Disclosure: the templates and services above are ours. Everything in this repository is free to use under the MIT license.
